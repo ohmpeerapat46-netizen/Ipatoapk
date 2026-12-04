@@ -39,7 +39,7 @@ workflows:
       - /tmp/xcodebuild_logs/*.log
     publishing:
       email:
-        recipients: []
-        notify:
-          success: false
-          failure: true
+        publishing:
+  email:
+    recipients:
+      - your-email@gmail.com
